@@ -17,3 +17,7 @@ SMCsamplers = "1.7.0-1"
 
 ["0.1.2-0"]
 SMCsamplers = "1.7.1-1"
+
+["0.1.3-0"]
+LogExpFunctions = "0.3"
+Random = "1"
