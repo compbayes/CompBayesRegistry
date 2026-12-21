@@ -1,0 +1,3 @@
+name = "MargLikeGibbsOutput"
+uuid = "f9799aad-b3fd-40b1-8125-3a6e42e29d64"
+repo = "https://github.com/compbayes/MargLikeGibbsOutput.jl.git"

@@ -12,3 +12,4 @@ a0cc7cb2-3ed8-4258-af5f-29b35e3f0e00 = { name = "TVDistributionalRegression", pa
 a6a4a4df-ba9f-45e9-bafc-bec3296762b9 = { name = "Utils", path = "U/Utils" }
 c829f553-22ac-4b19-a1dc-cc178927e19e = { name = "TVMultiSARMA", path = "T/TVMultiSARMA" }
 f0ebfa52-c0a7-45a5-a670-9dbd11d4b463 = { name = "TVGLMShrink", path = "T/TVGLMShrink" }
+f9799aad-b3fd-40b1-8125-3a6e42e29d64 = { name = "MargLikeGibbsOutput", path = "M/MargLikeGibbsOutput" }
