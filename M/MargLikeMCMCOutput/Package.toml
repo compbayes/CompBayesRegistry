@@ -1,0 +1,3 @@
+name = "MargLikeMCMCOutput"
+uuid = "d37258b7-bf60-4ba0-b219-f6130d0df97f"
+repo = "https://github.com/compbayes/MargLikeMCMCOutput.jl.git"
